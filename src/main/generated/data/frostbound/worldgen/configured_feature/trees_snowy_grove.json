@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "default": "frostbound:mega_snowfir",
+    "features": [
+      {
+        "chance": 0.2,
+        "feature": "frostbound:snowfir"
+      },
+      {
+        "chance": 0.4,
+        "feature": "frostbound:mega_snowfir"
+      }
+    ]
+  }
+}

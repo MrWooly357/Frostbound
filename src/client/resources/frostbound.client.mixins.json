@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "net.mrwooly357.frostbound.client.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "FogTypeMixin",
+    "CameraMixin",
+    "MinecraftMixin",
+    "FogRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

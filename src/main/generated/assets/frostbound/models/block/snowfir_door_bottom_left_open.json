@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_bottom_left_open",
+  "textures": {
+    "bottom": "frostbound:block/snowfir_door_bottom",
+    "top": "frostbound:block/snowfir_door_top"
+  }
+}

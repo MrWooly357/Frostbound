@@ -1,0 +1,13 @@
+classTweaker v2 official
+
+inject-interface net/minecraft/world/level/Level net/mrwooly357/frostbound/world/FrostboundLevel
+inject-interface net/minecraft/world/entity/Entity net/mrwooly357/frostbound/world/temperature/TemperatureManagerProviderMixinImpl
+inject-interface net/minecraft/world/entity/Entity net/mrwooly357/frostbound/world/temperature/ClientTemperatureProviderMixinImpl
+accessible method net/minecraft/world/entity/ai/attributes/Attribute <init> (Ljava/lang/String;D)V
+accessible field net/minecraft/client/renderer/fog/FogRenderer FOG_ENVIRONMENTS Ljava/util/List;
+extend-enum net/minecraft/world/level/material/FogType FROSTBOUND_BLIZZARD
+accessible class net/minecraft/world/level/levelgen/SurfaceRules$Context
+accessible field net/minecraft/world/level/levelgen/SurfaceRules$Context biome Ljava/util/function/Supplier;
+accessible class net/minecraft/world/level/levelgen/SurfaceRules$SurfaceRule
+inject-interface net/minecraft/world/level/levelgen/NoiseGeneratorSettings net/mrwooly357/frostbound/world/gen/FrostboundNoiseGeneratorSettingsMixinImpl
+inject-interface net/minecraft/world/level/block/Block net/mrwooly357/frostbound/world/block/FrostboundBlock

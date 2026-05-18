@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "frostbound:block/frozen_dirt",
+    "side": "frostbound:block/grassy_frozen_dirt_side",
+    "top": "frostbound:block/grassy_frozen_dirt_top"
+  }
+}

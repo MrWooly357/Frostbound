@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "snowy=false": {
+      "model": "frostbound:block/grassy_frozen_dirt"
+    },
+    "snowy=true": {
+      "model": "frostbound:block/grassy_frozen_dirt_snowy"
+    }
+  }
+}

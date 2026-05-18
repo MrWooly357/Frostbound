@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "frostbound:block/stripped_snowfir_log",
+    "side": "frostbound:block/stripped_snowfir_log"
+  }
+}

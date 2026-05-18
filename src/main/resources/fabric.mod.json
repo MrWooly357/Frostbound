@@ -1,0 +1,49 @@
+{
+	"schemaVersion": 1,
+	"id": "frostbound",
+	"version": "${version}",
+	"name": "Frostbound",
+	"description": "A mod about cold.",
+	"authors": [
+		"MrWooly357"
+	],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/frostbound/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			{
+				"value": "net.mrwooly357.frostbound.Frostbound",
+				"adapter": "kotlin"
+			}
+		],
+		"client": [
+			{
+				"value": "net.mrwooly357.frostbound.client.FrostboundClient",
+				"adapter": "kotlin"
+			}
+		],
+		"fabric-datagen": [
+			{
+				"value": "net.mrwooly357.frostbound.client.FrostboundDataGenerator",
+				"adapter": "kotlin"
+			}
+		]
+	},
+	"accessWidener": "frostbound.classtweaker",
+	"mixins": [
+		"frostbound.mixins.json",
+		{
+			"config": "frostbound.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*",
+		"fabric-language-kotlin": "*"
+	}
+}

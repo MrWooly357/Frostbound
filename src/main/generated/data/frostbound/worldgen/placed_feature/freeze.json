@@ -1,0 +1,8 @@
+{
+  "feature": "frostbound:freeze",
+  "placement": [
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

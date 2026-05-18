@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "frostbound:block/snowfir_slab"
+    },
+    "type=double": {
+      "model": "frostbound:block/snowfir_planks"
+    },
+    "type=top": {
+      "model": "frostbound:block/snowfir_slab_top"
+    }
+  }
+}

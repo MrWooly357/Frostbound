@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "frostbound:block/permafrost",
+    "particle": "frostbound:block/permafrost",
+    "side": "frostbound:block/grassy_permafrost_side_snowy",
+    "top": "frostbound:block/grassy_permafrost_top"
+  }
+}
